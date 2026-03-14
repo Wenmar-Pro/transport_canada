@@ -1,0 +1,23 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://data.tc.gc.ca/v1.3/api/eng/vehicle-recall-database/recall/vin/1G6DM57N540123456?format=json
+    body:
+      encoding: US-ASCII
+      string: ""
+    headers:
+      Accept:
+      - application/json
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Content-Type:
+      - application/json
+    body:
+      encoding: UTF-8
+      string: '{"results":[{"vin":"1G6DM57N540123456","summary":"Possible fuel system leak may cause fire risk","recall_number":"2023-123","make":"Fictional Motors"}]}'
+  recorded_at: Sat, 14 Mar 2026 00:00:00 GMT
+recorded_with: VCR 6.2.0
